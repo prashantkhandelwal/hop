@@ -22,7 +22,10 @@ use std::path::PathBuf;
 
 enum Command {
     Preview(PathBuf),
-    ExplorerPreview { path: PathBuf, name: String },
+    ExplorerPreview {
+        path: PathBuf,
+        name: String,
+    },
     SourceName(String),
     Watch,
     Settings,
